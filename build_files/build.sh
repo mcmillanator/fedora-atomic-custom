@@ -27,6 +27,7 @@ dnf5 install -y \
 	lazygit \
 	lnav \
 	mackup \
+	mkcert \
 	neovim \
 	nodejs \
 	perl \
