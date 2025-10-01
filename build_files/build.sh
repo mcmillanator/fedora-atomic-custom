@@ -16,6 +16,7 @@ dnf5 config-manager addrepo -y --from-repofile=https://cli.github.com/packages/r
 dnf5 install -y \
 	alacritty \
 	btop \
+	direnv \
 	docker \
 	docker-compose \
 	fastfetch \
