@@ -34,6 +34,7 @@ dnf5 install -y \
 	python3-pip \
 	python3-setuptools \
 	ripgrep \
+	ruby \
 	tmux \
 	zoxide \
 	zsh
